@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-21T12:02:53Z",
+  "generated_at": "2026-12-22T11:41:06Z",
   "classifier": "classifier-v2",
-  "run_id": "50781939680",
-  "registry_total": 23196,
-  "probed": 23196,
-  "adjudicated": 22839,
+  "run_id": "51031605069",
+  "registry_total": 23299,
+  "probed": 23299,
+  "adjudicated": 22942,
   "buckets": {
-    "Starts with zero configuration": 16450,
-    "Declares credential needs upfront": 4562,
-    "Undeclared credential requirement": 802,
-    "Broken outright": 1025
+    "Starts with zero configuration": 16535,
+    "Declares credential needs upfront": 4577,
+    "Undeclared credential requirement": 806,
+    "Broken outright": 1024
   },
   "undeclared_breakdown": {
-    "UNDECLARED_CREDENTIALS": 517,
-    "UNDECLARED_ARGS": 269,
+    "UNDECLARED_CREDENTIALS": 519,
+    "UNDECLARED_ARGS": 271,
     "NEEDS_LOCAL_SETUP": 16
   },
   "broken_breakdown": {
     "SILENT_EXIT_ZERO": 44,
-    "CRASH_ON_START": 689,
-    "INIT_RPC_ERROR": 43,
+    "INSTALL_FAILED": 47,
     "ZERO_TOOLS": 13,
-    "INSTALL_FAILED": 45,
-    "INIT_TIMEOUT": 64,
-    "NO_ENTRYPOINT": 36,
-    "INSTALL_TIMEOUT": 2,
-    "MISSING_SYSTEM_DEPENDENCY": 37,
+    "CRASH_ON_START": 686,
     "TOOLS_RPC_ERROR": 35,
+    "MISSING_SYSTEM_DEPENDENCY": 36,
+    "INIT_RPC_ERROR": 42,
+    "INIT_TIMEOUT": 66,
+    "TOOLS_TIMEOUT": 9,
+    "NO_ENTRYPOINT": 37,
     "PROBE_EXCEPTION": 8,
-    "TOOLS_TIMEOUT": 9
+    "INSTALL_TIMEOUT": 1
   },
   "policy_excluded": 357,
   "policy_breakdown": {
-    "BUILD_SCRIPTS_REQUIRED": 214,
-    "PLATFORM_UNSUPPORTED": 143
+    "PLATFORM_UNSUPPORTED": 142,
+    "BUILD_SCRIPTS_REQUIRED": 215
   },
-  "median_install_ms": 1514,
-  "median_boot_ms": 138,
-  "stdout_polluted": 298,
-  "distinct_schema_hashes": 15119,
-  "secondary_failure_rate": 0.058655221745350504,
+  "median_install_ms": 1484,
+  "median_boot_ms": 136,
+  "stdout_polluted": 301,
+  "distinct_schema_hashes": 15204,
+  "secondary_failure_rate": 0.05831767184919415,
   "bucket_ci95": {
     "Starts with zero configuration": [
-      71.44009690969581,
-      72.60433581096883
+      71.48884649698543,
+      72.64987012345877
     ],
     "Declares credential needs upfront": [
-      19.46114738148412,
-      20.498161358808506
+      19.438234761054186,
+      20.472446048317394
     ],
     "Undeclared credential requirement": [
-      3.280519290484396,
-      3.758191690201998
+      3.282636549818526,
+      3.759343553452125
     ],
     "Broken outright": [
-      4.2269888912505404,
-      4.764193711880585
+      4.2037526530477844,
+      4.738353876616397
     ]
   },
   "top_publisher": [
     "io.github.mrfentmen",
-    4398
+    4400
   ],
   "buckets_excl_top_publisher": {
-    "Starts with zero configuration": 12059,
-    "Declares credential needs upfront": 4560,
-    "Undeclared credential requirement": 801,
-    "Broken outright": 1021
+    "Starts with zero configuration": 12142,
+    "Declares credential needs upfront": 4575,
+    "Undeclared credential requirement": 805,
+    "Broken outright": 1020
   },
   "fixtures_ok": true
 }
